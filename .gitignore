@@ -1,0 +1,4 @@
+.terraform
+tf.state
+tfstate.backup
+*.tfvars.json
